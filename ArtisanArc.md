@@ -17,4 +17,4 @@ Contribute: Add your own resources, ideas, or tutorials to the project.
 Join the Community: Share your feedback, suggestions, and creations with us.
 Clone the Repository: Use the following command to clone the repository to your local machine:
 
-Git Clone git clone https://github.com/Warlord27/ArtisanArc.git
+Git Clone https://github.com/Warlord27/ArtisanArc.git
